@@ -77,6 +77,11 @@ window.SITE_CONTENT = {
     title: { en: "News", zh: "最新动态" },
     items: [
         {
+        date: "2026.12",
+        en: "🎉🎉Our paper addressed small defect detection is accepted by IOTJ!",
+        zh: "🎉🎉一篇小目标缺陷检测的论文被IOTJ录用。",
+      },
+        {
         date: "2026.11",
         en: "🎉🎉Our project won the provincial award in the AIC competition!",
         zh: "🎉🎉一个SMT视觉缺陷检测的项目被第八届全球校园人工智能算法精英大赛算法主题赛评为省级三等奖。",
